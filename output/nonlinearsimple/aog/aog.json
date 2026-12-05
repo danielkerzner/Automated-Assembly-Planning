@@ -1,6 +1,6 @@
 {
- "schema_version": 2,
- "cache_key": "09a92d79386dff41079090b0042c70e0221fc7e212e5abccbb0514add019e807",
+ "schema_version": 3,
+ "cache_key": "0cdb235a5dbd95cd9116fc766af11f6da42adea9ec3ebb0dee33933d8245e141",
  "component_ids": [
   "Part__Feature002",
   "Part__Feature003",
@@ -14,7 +14,8 @@
  "config": {
   "margin": 1.0,
   "group_consecutive": true,
-  "group_one_order": true
+  "group_one_order": true,
+  "allow_noncoherent": false
  },
  "stats": {
   "group_rule": false,
@@ -23,7 +24,7 @@
   "group_order_pruned_edges": 0,
   "N": 3,
   "n_movable": 3,
-  "n_standers": 0,
+  "n_standards": 0,
   "D": 6,
   "D_prime": 6,
   "V": 5,
@@ -36,11 +37,14 @@
   ],
   "connectivity_rule": true,
   "disconnected_dropped": 0,
+  "allow_noncoherent": false,
+  "noncoherent_escapes": 0,
+  "noncoherent_states": 0,
   "dead_ends": 0,
   "live_nodes": 5,
   "complete": true,
-  "time_s": 0.0022909000035724603,
-  "array_bytes": 562
+  "time_s": 0.001136100006988272,
+  "array_bytes": 567
  },
  "complete": true,
  "root": 0,
@@ -51,5 +55,5 @@
   "component003",
   null
  ],
- "date": "2026-11-10T10:00:35"
+ "date": "2026-12-04T19:40:19"
 }

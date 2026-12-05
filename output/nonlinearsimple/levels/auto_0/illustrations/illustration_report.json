@@ -14,7 +14,7 @@
         "component"
       ],
       "group": null,
-      "is_stander": false,
+      "is_standard": false,
       "png": "output\\nonlinearsimple\\levels\\auto_0\\illustrations\\step_01_component.png",
       "view": {
         "azimuth": 315.0,
@@ -51,7 +51,7 @@
         "component001"
       ],
       "group": null,
-      "is_stander": false,
+      "is_standard": false,
       "png": "output\\nonlinearsimple\\levels\\auto_0\\illustrations\\step_02_component001.png",
       "view": {
         "azimuth": 315.0,
@@ -80,14 +80,15 @@
     315.0,
     20.0
   ],
-  "config_hash": "fc4955af626f1e73da0bf50c6e3faee4c026ac68747d608759e04ac2aed203c5",
+  "config_hash": "0b6bf0f3eb1544978f4686a3de1849b81fbcc95a63cf1662a3d187342e4b7699",
   "stats": {
-    "layers_rasterized": 148,
-    "raster_s": 1.1394154000081471,
+    "layers_rasterized": 146,
+    "raster_s": 0.9728336000844138,
     "views_evaluated": 73,
-    "view_search_s": 1.0902550000027986,
-    "render_s": 1.3709306000018842,
-    "total_s": 2.461190699999861
+    "view_search_s": 1.0543793000106234,
+    "layers_loaded": 2,
+    "render_s": 1.3112763999961317,
+    "total_s": 2.3656600000103936
   },
   "config": {
     "image_size": [
@@ -141,7 +142,7 @@
     "xray_alpha": 0.25,
     "placed_color": "#bdbdbd",
     "new_color": "#f28e2b",
-    "stander_color": "#3b75af",
+    "standard_color": "#3b75af",
     "ghost_alpha": 0.35,
     "show_gravity": true,
     "mark_unstable": true,

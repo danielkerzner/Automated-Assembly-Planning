@@ -32,7 +32,7 @@
         "gap=0.3: direction=Vector (0.0, 0.0, 1.0), blockers=set()",
         "gap=0.8: direction=Vector (0.0, 0.0, 1.0), blockers=set()"
       ],
-      "seconds": 1.722
+      "seconds": 0.792
     },
     "S2": {
       "passed": true,
@@ -51,7 +51,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.726
+      "seconds": 0.361
     },
     "S3": {
       "passed": true,
@@ -70,7 +70,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.374
+      "seconds": 0.221
     },
     "S4": {
       "passed": true,
@@ -93,7 +93,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.083
+      "seconds": 0.042
     },
     "S5": {
       "passed": true,
@@ -112,7 +112,7 @@
         }
       ],
       "notes": [],
-      "seconds": 1.707
+      "seconds": 0.915
     },
     "S6": {
       "passed": true,
@@ -131,7 +131,7 @@
         }
       ],
       "notes": [],
-      "seconds": 1.138
+      "seconds": 0.619
     },
     "S7": {
       "passed": true,
@@ -146,7 +146,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.015
+      "seconds": 0.01
     },
     "S8": {
       "passed": true,
@@ -165,7 +165,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.575
+      "seconds": 0.361
     },
     "S9": {
       "passed": true,
@@ -180,7 +180,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.163
+      "seconds": 0.087
     },
     "S10": {
       "passed": true,
@@ -207,7 +207,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.028
+      "seconds": 0.035
     },
     "S11": {
       "passed": true,
@@ -238,7 +238,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.735
+      "seconds": 0.455
     },
     "S12": {
       "passed": true,
@@ -257,7 +257,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.91
+      "seconds": 0.408
     },
     "S13": {
       "passed": true,
@@ -272,7 +272,7 @@
         }
       ],
       "notes": [],
-      "seconds": 1.253
+      "seconds": 0.626
     }
   }
 }

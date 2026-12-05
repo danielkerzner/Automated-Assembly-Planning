@@ -14,11 +14,11 @@
         "base"
       ],
       "group": null,
-      "is_stander": false,
+      "is_standard": false,
       "png": "output\\obliquesimple\\illustrations\\step_01_base.png",
       "view": {
-        "azimuth": 0.0,
-        "elevation": 35.0,
+        "azimuth": 315.0,
+        "elevation": 50.0,
         "is_global": true
       },
       "view_kind": "global",
@@ -28,7 +28,7 @@
       "vis_start": 1.0,
       "vis_end_occluded": 1.0,
       "vis_start_occluded": 1.0,
-      "trajectory_px_frac": 0.14012819000207558,
+      "trajectory_px_frac": 0.39390618108034225,
       "in_frame": true,
       "footnote": [
         "Step 1 / 7   base   Tool: by hand"
@@ -51,21 +51,21 @@
         "cube"
       ],
       "group": null,
-      "is_stander": false,
+      "is_standard": false,
       "png": "output\\obliquesimple\\illustrations\\step_02_cube.png",
       "view": {
-        "azimuth": 0.0,
-        "elevation": 35.0,
+        "azimuth": 315.0,
+        "elevation": 50.0,
         "is_global": true
       },
       "view_kind": "global",
       "visible": true,
       "xray": false,
-      "vis_end": 0.8207547169811321,
+      "vis_end": 0.4874538745387454,
       "vis_start": 1.0,
-      "vis_end_occluded": 0.8207547169811321,
+      "vis_end_occluded": 0.4874538745387454,
       "vis_start_occluded": 1.0,
-      "trajectory_px_frac": 0.1232535945378247,
+      "trajectory_px_frac": 0.3464709900848665,
       "in_frame": true,
       "footnote": [
         "Step 2 / 7   cube   Tool: by hand"
@@ -100,21 +100,21 @@
         "plug"
       ],
       "group": "plug",
-      "is_stander": false,
+      "is_standard": false,
       "png": "output\\obliquesimple\\illustrations\\step_03-07_plug.png",
       "view": {
-        "azimuth": 270.0,
-        "elevation": 60.0,
-        "is_global": false
+        "azimuth": 315.0,
+        "elevation": 50.0,
+        "is_global": true
       },
-      "view_kind": "perturbed",
+      "view_kind": "global",
       "visible": true,
       "xray": false,
-      "vis_end": 0.7310344827586207,
+      "vis_end": 0.9424320827943079,
       "vis_start": 1.0,
-      "vis_end_occluded": 0.7310344827586207,
+      "vis_end_occluded": 0.9424320827943079,
       "vis_start_occluded": 1.0,
-      "trajectory_px_frac": 0.12369547953749284,
+      "trajectory_px_frac": 0.1104108841118024,
       "in_frame": true,
       "footnote": [
         "Steps 3-7 / 7   plug   Tool: by hand",
@@ -128,17 +128,17 @@
   ],
   "manual_path": "output\\obliquesimple\\illustrations\\manual.pdf",
   "global_view": [
-    0.0,
-    35.0
+    315.0,
+    50.0
   ],
-  "config_hash": "ad36996ad82dbcb9b8a99ec2a93d36f915a1aaaec90cbabf413d58d74820ffa7",
+  "config_hash": "29f7c074a5dcbdf3b1dc5abc1863c8f78914b30e97fa2864a66391de440552be",
   "stats": {
-    "layers_rasterized": 602,
-    "raster_s": 5.273742499703076,
-    "views_evaluated": 84,
-    "view_search_s": 4.152815899986308,
-    "render_s": 3.714487300021574,
-    "total_s": 7.867307299980894
+    "layers_rasterized": 518,
+    "raster_s": 4.761557900041225,
+    "views_evaluated": 73,
+    "view_search_s": 3.8677341000002343,
+    "render_s": 3.4722982999956002,
+    "total_s": 7.340040299997781
   },
   "config": {
     "image_size": [
@@ -186,15 +186,13 @@
       35,
       50
     ],
-    "vis_min_end": 0.5,
-    "vis_min_start": 0.5,
-    "min_trajectory_px_frac": 0.12,
-    "perturb_step_deg": 5.0,
-    "perturb_max_deg": 30.0,
+    "vis_min_end": 0.35,
+    "vis_min_start": 0.35,
+    "min_trajectory_px_frac": 0.1,
     "xray_alpha": 0.25,
     "placed_color": "#bdbdbd",
     "new_color": "#f28e2b",
-    "stander_color": "#3b75af",
+    "standard_color": "#3b75af",
     "ghost_alpha": 0.35,
     "show_gravity": true,
     "mark_unstable": true,

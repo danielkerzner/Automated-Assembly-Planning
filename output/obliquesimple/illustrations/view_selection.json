@@ -1,16 +1,16 @@
 {
-  "key": "4caa8fa6358dc7f372288a4ec367a8f0003d96cf4e2e7e081fea1f9046ec844b",
+  "key": "2dba199af558a56d73998d29a07e79d2cbe493b22f821bd9b097838ba930cb98",
   "global_view": [
-    0.0,
-    35.0
+    315.0,
+    50.0
   ],
   "choices": [
     {
       "step_index": 0,
       "warnings": [],
       "view": [
-        0.0,
-        35.0
+        315.0,
+        50.0
       ],
       "is_global": true,
       "kind": "global",
@@ -20,43 +20,43 @@
       "vis_start": 1.0,
       "vis_end_occluded": 1.0,
       "vis_start_occluded": 1.0,
-      "trajectory_px_frac": 0.14012819000207558,
+      "trajectory_px_frac": 0.39390618108034225,
       "in_frame": true
     },
     {
       "step_index": 1,
       "warnings": [],
       "view": [
-        0.0,
-        35.0
+        315.0,
+        50.0
       ],
       "is_global": true,
       "kind": "global",
       "visible": true,
       "xray": false,
-      "vis_end": 0.8207547169811321,
+      "vis_end": 0.4874538745387454,
       "vis_start": 1.0,
-      "vis_end_occluded": 0.8207547169811321,
+      "vis_end_occluded": 0.4874538745387454,
       "vis_start_occluded": 1.0,
-      "trajectory_px_frac": 0.1232535945378247,
+      "trajectory_px_frac": 0.3464709900848665,
       "in_frame": true
     },
     {
       "step_index": 2,
       "warnings": [],
       "view": [
-        270.0,
-        60.0
+        315.0,
+        50.0
       ],
-      "is_global": false,
-      "kind": "perturbed",
+      "is_global": true,
+      "kind": "global",
       "visible": true,
       "xray": false,
-      "vis_end": 0.7310344827586207,
+      "vis_end": 0.9424320827943079,
       "vis_start": 1.0,
-      "vis_end_occluded": 0.7310344827586207,
+      "vis_end_occluded": 0.9424320827943079,
       "vis_start_occluded": 1.0,
-      "trajectory_px_frac": 0.12369547953749284,
+      "trajectory_px_frac": 0.1104108841118024,
       "in_frame": true
     }
   ]

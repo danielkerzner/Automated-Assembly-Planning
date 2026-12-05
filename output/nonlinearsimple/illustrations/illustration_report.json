@@ -14,7 +14,7 @@
         "component002"
       ],
       "group": null,
-      "is_stander": false,
+      "is_standard": false,
       "png": "output\\nonlinearsimple\\illustrations\\step_01_component002.png",
       "view": {
         "azimuth": 330.0,
@@ -51,7 +51,7 @@
         "component003"
       ],
       "group": null,
-      "is_stander": false,
+      "is_standard": false,
       "png": "output\\nonlinearsimple\\illustrations\\step_02_component003.png",
       "view": {
         "azimuth": 330.0,
@@ -88,7 +88,7 @@
         "auto_0 (component + component001)"
       ],
       "group": null,
-      "is_stander": false,
+      "is_standard": false,
       "png": "output\\nonlinearsimple\\illustrations\\step_03_auto_0_component_component001.png",
       "view": {
         "azimuth": 330.0,
@@ -117,14 +117,15 @@
     330.0,
     20.0
   ],
-  "config_hash": "d8418d1a95b9b2382cd7412e9ab83eed5d4a68ec7c0535467d37c016f30cadc3",
+  "config_hash": "831dfbd7d0d503ef68238be9c5797519ce60767617eb5577a3e65dc009e899ce",
   "stats": {
-    "layers_rasterized": 222,
-    "raster_s": 3.41833329993824,
+    "layers_rasterized": 219,
+    "raster_s": 2.525762199962628,
     "views_evaluated": 73,
-    "view_search_s": 2.938850699996692,
-    "render_s": 2.658509699998831,
-    "total_s": 5.597364900000684
+    "view_search_s": 2.65694899999653,
+    "layers_loaded": 3,
+    "render_s": 1.8686485000071116,
+    "total_s": 4.525602299996535
   },
   "config": {
     "image_size": [
@@ -178,7 +179,7 @@
     "xray_alpha": 0.25,
     "placed_color": "#bdbdbd",
     "new_color": "#f28e2b",
-    "stander_color": "#3b75af",
+    "standard_color": "#3b75af",
     "ghost_alpha": 0.35,
     "show_gravity": true,
     "mark_unstable": true,

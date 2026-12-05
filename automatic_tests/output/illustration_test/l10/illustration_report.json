@@ -122,11 +122,11 @@
   "config_hash": "c2515b97faa9958805f8efce7681fe33eb2c143efd4e443ec1eff4b6f6e7b145",
   "stats": {
     "layers_rasterized": 222,
-    "raster_s": 0.18149570004607085,
+    "raster_s": 0.0964539998822147,
     "views_evaluated": 73,
-    "view_search_s": 0.2651311999943573,
-    "render_s": 0.713929100005771,
-    "total_s": 0.9790652999945451
+    "view_search_s": 0.14654840000730474,
+    "render_s": 0.3513258000020869,
+    "total_s": 0.4978776000061771
   },
   "config": {
     "image_size": [

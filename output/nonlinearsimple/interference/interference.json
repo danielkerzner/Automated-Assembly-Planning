@@ -1,5 +1,5 @@
 {
- "cache_key": "9a94bf62911c9d383e1c082d038170fb8a64de5eb91b0695f17927f74bb195bd",
+ "cache_key": "1b226dc001464e76ce0a13d2b71b4639157a6a8f9938e5c32fefc94f7f421933",
  "component_ids": [
   "Part__Feature",
   "Part__Feature001",
@@ -265,11 +265,11 @@
   }
  },
  "config": {
-  "step": 5.0,
+  "step": 5,
   "volume_epsilon": 1e-06,
   "overlap_tol": 1.0,
   "margin": 1.0,
-  "gap_skip": true,
+  "gap_skip": false,
   "use_broad_phase": true
  },
  "contact_threshold": 0.1,
@@ -304,25 +304,25 @@
   "broad_phase_settled": 10,
   "broad_phase_share": 0.2777777777777778,
   "stepped_tests": 26,
-  "mean_test_time_s": 0.02492499615422835,
-  "max_test_time_s": 0.03801489999750629,
+  "mean_test_time_s": 0.016472823076653115,
+  "max_test_time_s": 0.025657100006355904,
   "iterations": 30,
   "mean_iterations": 1.1538461538461537,
   "max_iterations": 2,
   "common_calls": 30,
-  "distToShape_calls": 30,
+  "distToShape_calls": 0,
   "gap_travel_share": 0.0,
   "pair_times_s": {
-   "0,1": 0.16279780000331812,
-   "0,2": 0.1439853999982006,
-   "0,3": 0.02340610000101151,
-   "1,2": 0.0214412000059383,
-   "1,3": 0.14750099999946542,
-   "2,3": 0.15534219999972265
+   "0,1": 0.09028079999552574,
+   "0,2": 0.09661680000135675,
+   "0,3": 0.023588900003232993,
+   "1,2": 0.022289300002739765,
+   "1,3": 0.10687440000765491,
+   "2,3": 0.0958634999988135
   },
-  "matrix_time_s": 0.6544737000076566,
-  "total_time_s": 0.7980470999973477
+  "matrix_time_s": 0.43551370000932366,
+  "total_time_s": 0.5555953000002773
  },
  "freecad_version": "1.1.0",
- "date": "2026-11-10T10:00:35"
+ "date": "2026-12-04T19:40:19"
 }

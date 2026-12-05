@@ -305,11 +305,11 @@
   "config_hash": "77c58fab2bfcd58a900007d9bf2b32403bdb30ccf0a8e2d3721f8b817ec8d41c",
   "stats": {
     "layers_rasterized": 592,
-    "raster_s": 16.323483300206135,
+    "raster_s": 3.5165015001402935,
     "views_evaluated": 73,
-    "view_search_s": 18.5068348999921,
-    "render_s": 17.90988500000094,
-    "total_s": 36.41675789999135
+    "view_search_s": 4.687826399996993,
+    "render_s": 5.074268400014262,
+    "total_s": 9.762116400001105
   },
   "config": {
     "image_size": [

@@ -18,7 +18,7 @@
       "notes": [
         "random cases: V from 1 to 524, 131 non-trivial"
       ],
-      "seconds": 657.467
+      "seconds": 5.382
     },
     "A2": {
       "passed": true,
@@ -33,7 +33,7 @@
         }
       ],
       "notes": [],
-      "seconds": 1.293
+      "seconds": 0.121
     },
     "A2b": {
       "passed": true,
@@ -51,7 +51,7 @@
         "root out-edge: industrial_fastner_part001 (Part__Feature005) [(0.0, 1.0, 0.0), (0.0, -1.0, 0.0)]",
         "V=61, E=141, per level [1, 5, 10, 12, 12, 10, 5, 5, 1], dead ends 0, complete=True"
       ],
-      "seconds": 0.001
+      "seconds": 0.0
     },
     "A3": {
       "passed": true,
@@ -82,7 +82,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.013
+      "seconds": 0.001
     },
     "A4": {
       "passed": true,
@@ -101,7 +101,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.062
+      "seconds": 0.001
     },
     "A5": {
       "passed": true,
@@ -116,11 +116,11 @@
         }
       ],
       "notes": [
-        "N=12: 1.08 s, arrays 0.5 MB, peak traced 1.2 MB",
-        "N=16: 1.78 s, arrays 10.2 MB, peak traced 23.7 MB",
+        "N=12: 0.16 s, arrays 0.5 MB, peak traced 1.2 MB",
+        "N=16: 0.37 s, arrays 10.2 MB, peak traced 23.7 MB",
         "N = 20 skipped (run with --groups scale)"
       ],
-      "seconds": 2.866
+      "seconds": 0.536
     },
     "A6": {
       "passed": true,
@@ -147,7 +147,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.013
+      "seconds": 0.002
     },
     "A7": {
       "passed": true,
@@ -174,7 +174,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.006
+      "seconds": 0.001
     },
     "A8": {
       "passed": true,
@@ -223,7 +223,7 @@
       "notes": [
         "industrial_fastner assembly-box check skipped (run with --groups real)"
       ],
-      "seconds": 0.036
+      "seconds": 0.005
     },
     "A9": {
       "passed": true,
@@ -274,7 +274,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.389
+      "seconds": 0.072
     },
     "A10": {
       "passed": true,
@@ -297,7 +297,7 @@
         }
       ],
       "notes": [],
-      "seconds": 16.476
+      "seconds": 0.475
     },
     "A11": {
       "passed": true,
@@ -312,7 +312,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.135
+      "seconds": 0.023
     },
     "A12": {
       "passed": true,
@@ -363,7 +363,7 @@
         }
       ],
       "notes": [],
-      "seconds": 1.299
+      "seconds": 0.125
     },
     "A13": {
       "passed": true,
@@ -418,7 +418,7 @@
         }
       ],
       "notes": [],
-      "seconds": 1.212
+      "seconds": 0.106
     },
     "A14": {
       "passed": true,
@@ -473,7 +473,7 @@
         }
       ],
       "notes": [],
-      "seconds": 0.067
+      "seconds": 0.007
     }
   }
 }

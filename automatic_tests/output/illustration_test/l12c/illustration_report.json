@@ -157,12 +157,12 @@
   "config_hash": "57ba5f9db144bae28c321605ad61e09941b45a8d6df6008ab5060161eca1a769",
   "stats": {
     "layers_rasterized": 4,
-    "raster_s": 0.00566120000439696,
+    "raster_s": 0.0016762999875936657,
     "views_evaluated": 1,
-    "view_search_s": 0.11694400000851601,
+    "view_search_s": 0.012242900003911927,
     "layers_loaded": 4,
-    "render_s": 0.9544299999979557,
-    "total_s": 1.0713804999977583
+    "render_s": 0.3236178000079235,
+    "total_s": 0.33586429999559186
   },
   "config": {
     "image_size": [

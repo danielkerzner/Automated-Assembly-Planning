@@ -85,11 +85,11 @@
   "config_hash": "3ede08878d8f2a76f5399b8074ea64f7c081983cdb0ebffc198b50554d83dbad",
   "stats": {
     "layers_rasterized": 148,
-    "raster_s": 0.5850111000327161,
+    "raster_s": 0.3461492001079023,
     "views_evaluated": 73,
-    "view_search_s": 0.6512882000097306,
-    "render_s": 0.5303465000033611,
-    "total_s": 1.181640900002094
+    "view_search_s": 0.38572770000610035,
+    "render_s": 0.28477669999119826,
+    "total_s": 0.6705096999939997
   },
   "config": {
     "image_size": [
