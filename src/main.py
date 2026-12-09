@@ -50,6 +50,13 @@ How to run
                                  feasible only if both sub-assemblies it joins (before and after the
                                  insertion) are graspable as one object. One extra grasp-engine call per
                                  distinct sub-assembly.
+        --withoutstandards       Override the BOM: treat every component as an ordinary movable part,
+                                 none as a standard (`is_standard`/`screw`/`nut` forced false before the
+                                 hierarchy is built). Default: off -- standards stay categorized, which is
+                                 needed for thread pitch/turn-count display (see
+                                 docs/standard-timing-findings.md). In robot mode this means no component
+                                 ever gets a tool (ToolChecker.step is only called for a standard); every
+                                 part goes through the gripper-only path instead.
 
     Example
         python src/main.py data/assembly.step data/assembly_bom.csv output/assembly --mode manual --step 5
@@ -81,6 +88,21 @@ def _read_bom_rows(bom_path: Path) -> list[dict]:
     """[AUX] Read the BOM CSV as a list of row dicts (utf-8 with optional BOM), for `build_hierarchy`."""
     with open(bom_path, newline="", encoding="utf-8-sig") as f:
         return list(csv.DictReader(f))
+
+
+def _strip_standard_flags(bom_rows: list[dict]) -> tuple[set[str], dict]:
+    """[AUX] --withoutstandards: force every row's `is_standard`/`screw`/`nut` to false, in place.
+
+    `bom_rows` is mutated (not just `bom_labels`/`bom_categories`) because `build_hierarchy` also reads
+    `is_standard` straight from the rows, for a container's own standard flag (docs/subassembly-spec.md
+    section 3). Returns the now-empty `(bom_labels, bom_categories)` pair, matching what
+    `load_bom`/`load_standard_categories` would have returned for a BOM with no standards at all.
+    """
+    for row in bom_rows:
+        for col in ("is_standard", "screw", "nut"):
+            if col in row:
+                row[col] = "false"
+    return set(), {}
 
 
 def _step_kind(hier: Hierarchy, container_id: str, step: dict) -> str:
@@ -175,13 +197,16 @@ def run_pipeline(
     optimization_config: OptimizationConfig | None = None,
     force_interference: bool = False,
     max_level_components: int = DEFAULT_MAX_LEVEL_COMPONENTS,
+    without_standards: bool = False,
 ) -> dict:
     """[MAIN] Run the full manual-mode pipeline on one assembly and write plan.json.
 
     Inputs: STEP, BOM and output folder; optional config objects (None = each stage's defaults, which is
     what the command line uses except for the collision step); `force_interference` to bypass the
-    interference cache; `max_level_components` for the size guard. Output: the plan.json dict (also
-    written to `output_dir/plan.json`). A "locked" root level is a normal result, not an exception.
+    interference cache; `max_level_components` for the size guard; `without_standards` to override the
+    BOM so every component is treated as an ordinary movable part (see `_parse_args`'s
+    `--withoutstandards` help). Output: the plan.json dict (also written to `output_dir/plan.json`). A
+    "locked" root level is a normal result, not an exception.
 
     Steps: load STEP and BOM, build the hierarchy and check sizes, solve the root level (which recurses
     into every processed sub-assembly), then convert the result to JSON.
@@ -194,6 +219,8 @@ def run_pipeline(
     bom_labels = load_bom(bom_path)
     bom_categories = load_standard_categories(bom_path)
     bom_rows = _read_bom_rows(bom_path)
+    if without_standards:
+        bom_labels, bom_categories = _strip_standard_flags(bom_rows)
 
     # Sub-assembly tree from the STEP, decided by the BOM `processed` column; fail early on oversized levels.
     hier = build_hierarchy(doc, bom_rows=bom_rows)
@@ -268,6 +295,13 @@ def _parse_args() -> argparse.Namespace:
         help="robot mode only: an edge is feasible only if both sub-assemblies it joins (before and after the "
              "insertion) are graspable as one object (one extra grasp-engine call per distinct sub-assembly).",
     )
+    parser.add_argument(
+        "--withoutstandards",
+        action="store_true",
+        help="Treat every component as an ordinary movable part, overriding the BOM's is_standard/screw/nut "
+             "columns. Default: off -- standards stay categorized (needed for thread pitch/turn-count display; "
+             "see docs/standard-timing-findings.md).",
+    )
     return parser.parse_args()
 
 
@@ -310,6 +344,7 @@ def _main_robot(args) -> int:
         collision_config=CollisionConfig(step=args.step, gap_skip=args.gapskipping),
         force_interference=args.force_interference,
         max_level_components=args.max_level_components,
+        without_standards=args.withoutstandards,
     )
     robot = plan_dict["robot"]
     if not robot["feasible"]:
@@ -334,6 +369,7 @@ def main() -> int:
         collision_config=CollisionConfig(step=args.step, gap_skip=args.gapskipping),
         force_interference=args.force_interference,
         max_level_components=args.max_level_components,
+        without_standards=args.withoutstandards,
     )
     if plan_dict["level"]["status"] == "locked":
         print(f"LOCKED: the root level could not be fully disassembled -- Phase 2 found no closed "

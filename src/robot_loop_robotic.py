@@ -361,12 +361,15 @@ def engine_tag(config: RobotConfig, gripper_yaml: Path) -> str:
 def run_robot_pipeline(step_path, bom_path, output_dir, robot_config: RobotConfig | None = None,
                        preprocessing_config=None, collision_config=None,
                        optimization_config: OptimizationConfig | None = None, force_interference: bool = False,
-                       max_level_components: int = 20) -> dict:
+                       max_level_components: int = 20, without_standards: bool = False) -> dict:
     """[MAIN] Robot-mode pipeline: Preprocessing -> Interference -> AoG -> robot loop (Optimization + grasp/tool checks) -> plan.json.
 
     Inputs: STEP, BOM, output folder, optional configs (None = defaults), `force_interference`, the level
-    size guard. Output: the plan.json dict (also written), with the `robot` block. Flat assemblies only
-    (ValueError for nested sub-assemblies, or if the AoG is incomplete).
+    size guard, `without_standards` (--withoutstandards: treat every component as movable, overriding the
+    BOM; ToolChecker.step is only ever called for a standard -- see main.py's _parse_args -- so with no
+    standards every component just goes through the gripper-only path). Output: the plan.json dict (also
+    written), with the `robot` block. Flat assemblies only (ValueError for nested sub-assemblies, or if
+    the AoG is incomplete).
 
     It builds the root level exactly like `levels.solve_level` (same caches), then the point clouds, the
     tool checker and the grasp engine (as a context manager, so the worker is always closed), computes
@@ -396,6 +399,12 @@ def run_robot_pipeline(step_path, bom_path, output_dir, robot_config: RobotConfi
     bom_categories = load_standard_categories(bom_path)
     with open(bom_path, newline="", encoding="utf-8-sig") as f:
         bom_rows = list(csv.DictReader(f))
+    if without_standards:
+        for row in bom_rows:
+            for col in ("is_standard", "screw", "nut"):
+                if col in row:
+                    row[col] = "false"
+        bom_labels, bom_categories = set(), {}
     hier = build_hierarchy(doc, bom_rows=bom_rows)
     root = hier.containers[hier.root]
     if root.child_ids:

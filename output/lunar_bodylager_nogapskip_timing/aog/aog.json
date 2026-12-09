@@ -1,6 +1,6 @@
 {
- "schema_version": 2,
- "cache_key": "af47f18faa46ccc7fba7a0bd2e0087348e1990e860988ca78c002929c1aa3da4",
+ "schema_version": 3,
+ "cache_key": "7257b66c7a06aff678ae4298308b1640cc5a0e758587ba2299346df9f5bd7af3",
  "component_ids": [
   "Part__Feature",
   "Part__Feature001",
@@ -68,7 +68,8 @@
  "config": {
   "margin": 1.0,
   "group_consecutive": true,
-  "group_one_order": true
+  "group_one_order": true,
+  "allow_noncoherent": false
  },
  "stats": {
   "group_rule": true,
@@ -106,7 +107,7 @@
   "group_order_pruned_edges": 2040,
   "N": 30,
   "n_movable": 6,
-  "n_standers": 24,
+  "n_standards": 24,
   "D": 10,
   "D_prime": 10,
   "V": 1074,
@@ -146,11 +147,14 @@
   ],
   "connectivity_rule": true,
   "disconnected_dropped": 164,
+  "allow_noncoherent": false,
+  "noncoherent_escapes": 0,
+  "noncoherent_states": 1,
   "dead_ends": 12,
   "live_nodes": 1026,
   "complete": true,
-  "time_s": 0.6206601000158116,
-  "array_bytes": 47755
+  "time_s": 0.13789490005001426,
+  "array_bytes": 48829
  },
  "complete": true,
  "root": 0,
@@ -201,5 +205,5 @@
   "M4nut",
   "M4nut"
  ],
- "date": "2026-11-19T13:42:54"
+ "date": "2026-12-07T11:55:43"
 }
